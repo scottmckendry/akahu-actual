@@ -8,12 +8,24 @@
     ':disableRateLimiting',
   ],
   separateMajorMinor: false,
+  lockFileMaintenance: {
+    enabled: true,
+  },
   packageRules: [
     {
       semanticCommitType: 'fix',
       matchPackageNames: [
         '*',
       ],
+    },
+    {
+      matchManagers: [
+        'bun',
+      ],
+      matchDepTypes: [
+        '!engines',
+      ],
+      rangeStrategy: 'bump',
     },
     {
       matchDatasources: [
