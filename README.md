@@ -1,5 +1,12 @@
 # Akahu to Actual Budget 🚀
 
+> [!WARNING]
+> This project is now **unmaintained**. I no longer use it and will not be maintaining it going forward.
+>
+> Actual Budget now has **native Akahu support**, and it's very good. You should use that instead: [Actual Budget Akahu bank sync documentation](https://actualbudget.org/docs/advanced/bank-sync/akahu/).
+>
+> Note that **v0.15.1 supports only a single minor version of Actual Budget: 26.12.x**. This is enforced by a version check, so it will refuse to run against any other release. Please switch to native Akahu support before upgrading your server version.
+
 A dead-simple script that connects the brilliant [Akahu API](https://akahu.nz/) to the equally brilliant [Actual Budget](https://actualbudget.org/) app.
 
 An ideal solution for Kiwis who want to use Actual Budget to manage their finances, but find the manual import process a bit tedious.
