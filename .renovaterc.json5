@@ -8,12 +8,32 @@
     ':disableRateLimiting',
   ],
   separateMajorMinor: false,
+  lockFileMaintenance: {
+    // The bun manager never parses bun.lock, so drift inside a satisfied range
+    // is only recoverable by regenerating the lock from scratch.
+    enabled: true,
+  },
   packageRules: [
     {
       semanticCommitType: 'fix',
       matchPackageNames: [
         '*',
       ],
+    },
+    {
+      // The bun manager extracts deps from package.json but not bun.lock, so
+      // there is no lockedVersion to compare against and the default
+      // update-lockfile range strategy silently produces no updates for
+      // anything already satisfied by the current range. Bump the manifest
+      // range instead and let the artifact step rewrite the lock.
+      // See renovatebot/renovate#47856.
+      matchManagers: [
+        'bun',
+      ],
+      matchDepTypes: [
+        '!engines',
+      ],
+      rangeStrategy: 'bump',
     },
     {
       matchDatasources: [
