@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.15.1](https://github.com/scottmckendry/akahu-actual/compare/v0.15.0...v0.15.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** update (1 packages) ([1b92521](https://github.com/scottmckendry/akahu-actual/commit/1b925211f0b497f171b10f8a6c35e438b8cc9149))
+* **deps:** update actions (2 packages) ([f95b5fe](https://github.com/scottmckendry/akahu-actual/commit/f95b5feb37a01db9adbecee782cac3de39301d19))
+* **deps:** update npm (4 packages) ([5b965a8](https://github.com/scottmckendry/akahu-actual/commit/5b965a87db42f73e49a23d1f7b00c2908e5b5d57))
+* **renovate:** bun lockfile workaround ([c741630](https://github.com/scottmckendry/akahu-actual/commit/c7416302b59d3cdbafaf86959bf36d32da5419a2))
+
 ## [0.15.0](https://github.com/scottmckendry/akahu-actual/compare/v0.14.6...v0.15.0) (2026-11-04)
 
 
