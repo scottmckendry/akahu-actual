@@ -2,7 +2,7 @@
     "name": "akahu-actual",
     "private": true,
     "version": "0.15.1",
-    "packageManager": "bun@1.4.5",
+    "packageManager": "bun@1.5.0",
     "engines": {
         "bun": ">=1.4.1"
     },
@@ -17,7 +17,7 @@
         "akahu": "^2.6.0"
     },
     "devDependencies": {
-        "@types/bun": "^1.4.5",
-        "typescript": "^7.0.2"
+        "@types/bun": "^1.5.0",
+        "typescript": "^7.1.2"
     }
 }
